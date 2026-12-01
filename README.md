@@ -33,7 +33,7 @@ Days| Topics
 
 To develop practical knowledge of frontend and backend development and understand how to build full-stack web applications.
 
- Learning, Practising & Growing
+
 
 This repository represents my dedication, consistency and progress in web development.
 
