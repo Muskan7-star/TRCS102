@@ -2,7 +2,7 @@ MERN Stack Development Training
 
 <p align="center">
   <img src="https://img.shields.io/badge/MERN-Stack-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Duration-4%20Weeks-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Duration-6%20Weeks-blue?style=for-the-badge" />
 </p> About
 
 This repository contains my learning journey during a 4-week MERN Stack Development Training program. It includes daily notes, coding examples, practical tasks and concepts related to full-stack web development.
